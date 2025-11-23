@@ -1,7 +1,26 @@
+# macOS
+.DS_Store
+
+# Draft folder: 개인 연습 폴더 
+draft/
+
+
+# PowerPoint 임시 파일
+~$*.pptx
+*.tmp
+
+# # Model
+*.pkl
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
+
+# Python
+*.pyc
+__pycache__/
+*.pickle
 
 # C extensions
 *.so
